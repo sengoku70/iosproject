@@ -1,4 +1,4 @@
-import SwiftUI
+import UIKit
 
 enum Grade: String, Codable {
     case aPlus = "A+"
@@ -6,7 +6,7 @@ enum Grade: String, Codable {
     case b = "B"
     case c = "C"
     case f = "F"
-    
+
     var title: String {
         switch self {
         case .aPlus: return "Outstanding!"
@@ -16,7 +16,7 @@ enum Grade: String, Codable {
         case .f: return "Keep Practicing!"
         }
     }
-    
+
     var subtitle: String {
         switch self {
         case .aPlus: return "Flawless demonstration of concepts."
@@ -26,17 +26,17 @@ enum Grade: String, Codable {
         case .f: return "Don't worry! Review the detailed answers and try again."
         }
     }
-    
-    var color: Color {
+
+    var color: UIColor {
         switch self {
-        case .aPlus: return Color.yellow
-        case .a: return Color.green
-        case .b: return Color.blue
-        case .c: return Color.orange
-        case .f: return Color.red
+        case .aPlus: return .systemYellow
+        case .a: return .systemGreen
+        case .b: return .systemBlue
+        case .c: return .systemOrange
+        case .f: return .systemRed
         }
     }
-    
+
     var iconName: String {
         switch self {
         case .aPlus: return "trophy.fill"
@@ -59,9 +59,11 @@ struct TestResult: Identifiable, Codable {
     let unanswered: Int
     let scorePercentage: Double
     let timeTakenSeconds: Int
-    let userAnswers: [Int: Int] // question index -> option index
+    let xpEarned: Int
+    let maxCombo: Int
+    let userAnswers: [Int: Int]
     let questions: [Question]
-    
+
     init(
         id: UUID = UUID(),
         category: QuizCategory,
@@ -73,6 +75,8 @@ struct TestResult: Identifiable, Codable {
         unanswered: Int,
         scorePercentage: Double,
         timeTakenSeconds: Int,
+        xpEarned: Int = 0,
+        maxCombo: Int = 0,
         userAnswers: [Int: Int],
         questions: [Question]
     ) {
@@ -86,10 +90,12 @@ struct TestResult: Identifiable, Codable {
         self.unanswered = unanswered
         self.scorePercentage = scorePercentage
         self.timeTakenSeconds = timeTakenSeconds
+        self.xpEarned = xpEarned
+        self.maxCombo = maxCombo
         self.userAnswers = userAnswers
         self.questions = questions
     }
-    
+
     var grade: Grade {
         if scorePercentage >= 95.0 { return .aPlus }
         if scorePercentage >= 80.0 { return .a }
@@ -97,18 +103,18 @@ struct TestResult: Identifiable, Codable {
         if scorePercentage >= 60.0 { return .c }
         return .f
     }
-    
+
     var isPassed: Bool {
         scorePercentage >= 60.0
     }
-    
+
     var formattedDate: String {
         let formatter = DateFormatter()
         formatter.dateStyle = .medium
         formatter.timeStyle = .short
         return formatter.string(from: date)
     }
-    
+
     var formattedDuration: String {
         let minutes = timeTakenSeconds / 60
         let seconds = timeTakenSeconds % 60
@@ -118,14 +124,14 @@ struct TestResult: Identifiable, Codable {
             return "\(seconds)s"
         }
     }
-    
+
     var shareableSummary: String {
         """
-        📊 Test Result: \(categoryTitle)
+        QuizPulse Result: \(categoryTitle)
         Score: \(Int(scorePercentage.rounded()))% (\(correctAnswers)/\(totalQuestions))
         Grade: \(grade.rawValue) - \(grade.title)
+        XP Earned: +\(xpEarned) XP | Best Combo: \(maxCombo)x
         Time: \(formattedDuration)
-        Status: \(isPassed ? "✅ Passed" : "❌ Needs Practice")
         """
     }
 }

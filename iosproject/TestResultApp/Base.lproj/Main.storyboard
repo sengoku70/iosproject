@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23094" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="LOGIN-VC-001">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23084"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Login View Controller-->
+        <scene sceneID="SCN-LOGIN-001">
+            <objects>
+                <viewController storyboardIdentifier="LoginViewController" id="LOGIN-VC-001" customClass="LoginViewController" customModule="TestResultApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="LOGIN-VW-001">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="QuizPulse — Login &amp; Sign Up" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LOGIN-LB-001">
+                                <rect key="frame" x="24" y="414" width="345" height="24"/>
+                                <fontDescription key="fontDescription" style="UICTFontTextStyleTitle3"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="LOGIN-SA-001"/>
+                        <color key="backgroundColor" systemColor="systemGroupedBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="LOGIN-LB-001" firstAttribute="centerY" secondItem="LOGIN-VW-001" secondAttribute="centerY" id="LOGIN-C-001"/>
+                            <constraint firstItem="LOGIN-LB-001" firstAttribute="leading" secondItem="LOGIN-SA-001" secondAttribute="leading" constant="24" id="LOGIN-C-002"/>
+                            <constraint firstItem="LOGIN-SA-001" firstAttribute="trailing" secondItem="LOGIN-LB-001" secondAttribute="trailing" constant="24" id="LOGIN-C-003"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="LOGIN-FR-001" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-1100" y="0"/>
+        </scene>
+
+        <!--Main Tab Bar Controller-->
+        <scene sceneID="SCN-TAB-001">
+            <objects>
+                <tabBarController storyboardIdentifier="MainTabBarController" id="TAB-VC-001" customClass="MainTabBarController" customModule="TestResultApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <tabBar key="tabBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="TAB-BAR-001">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="49"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </tabBar>
+                    <connections>
+                        <segue destination="NAV-HOME-001" kind="relationship" relationship="viewControllers" id="REL-HOME-001"/>
+                        <segue destination="NAV-TOPICS-001" kind="relationship" relationship="viewControllers" id="REL-TOPICS-001"/>
+                        <segue destination="NAV-LIVE-001" kind="relationship" relationship="viewControllers" id="REL-LIVE-001"/>
+                        <segue destination="NAV-PROFILE-001" kind="relationship" relationship="viewControllers" id="REL-PROFILE-001"/>
+                    </connections>
+                </tabBarController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="TAB-FR-001" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-200" y="0"/>
+        </scene>
+
+        <!--Nav: Dashboard-->
+        <scene sceneID="SCN-NAV-HOME">
+            <objects>
+                <navigationController id="NAV-HOME-001" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Dashboard" image="house.fill" catalog="system" id="TBI-HOME-001"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="NB-HOME-001">
+                        <rect key="frame" x="0.0" y="59" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="HOME-VC-001" kind="relationship" relationship="rootViewController" id="ROOT-HOME-001"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="NAV-HOME-FR" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="700" y="-750"/>
+        </scene>
+
+        <!--Home View Controller-->
+        <scene sceneID="SCN-HOME-001">
+            <objects>
+                <viewController storyboardIdentifier="HomeViewController" id="HOME-VC-001" customClass="HomeViewController" customModule="TestResultApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="HOME-VW-001">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Learner Dashboard (XP, Level, Streak, Quick Practice)" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="HOME-LB-001">
+                                <rect key="frame" x="24" y="414" width="345" height="24"/>
+                                <fontDescription key="fontDescription" style="UICTFontTextStyleTitle3"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="HOME-SA-001"/>
+                        <color key="backgroundColor" systemColor="systemGroupedBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="HOME-LB-001" firstAttribute="centerY" secondItem="HOME-VW-001" secondAttribute="centerY" id="HOME-C-001"/>
+                            <constraint firstItem="HOME-LB-001" firstAttribute="leading" secondItem="HOME-SA-001" secondAttribute="leading" constant="24" id="HOME-C-002"/>
+                            <constraint firstItem="HOME-SA-001" firstAttribute="trailing" secondItem="HOME-LB-001" secondAttribute="trailing" constant="24" id="HOME-C-003"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Dashboard" id="HOME-NI-001"/>
+                    <connections>
+                        <segue destination="QUIZ-VC-001" kind="show" identifier="showQuizFromHomeSegue" id="SEG-HOME-QUIZ"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="HOME-FR-001" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1550" y="-750"/>
+        </scene>
+
+        <!--Nav: Topics-->
+        <scene sceneID="SCN-NAV-TOPICS">
+            <objects>
+                <navigationController id="NAV-TOPICS-001" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Topics" image="list.bullet.rectangle.fill" catalog="system" id="TBI-TOPICS-001"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="NB-TOPICS-001">
+                        <rect key="frame" x="0.0" y="59" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="TOPICS-VC-001" kind="relationship" relationship="rootViewController" id="ROOT-TOPICS-001"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="NAV-TOPICS-FR" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="700" y="-50"/>
+        </scene>
+
+        <!--Topics View Controller-->
+        <scene sceneID="SCN-TOPICS-001">
+            <objects>
+                <viewController storyboardIdentifier="TopicsViewController" id="TOPICS-VC-001" customClass="TopicsViewController" customModule="TestResultApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="TOPICS-VW-001">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Topics Catalog (Grouped UITableView)" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="TOPICS-LB-001">
+                                <rect key="frame" x="24" y="414" width="345" height="24"/>
+                                <fontDescription key="fontDescription" style="UICTFontTextStyleTitle3"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="TOPICS-SA-001"/>
+                        <color key="backgroundColor" systemColor="systemGroupedBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="TOPICS-LB-001" firstAttribute="centerY" secondItem="TOPICS-VW-001" secondAttribute="centerY" id="TOPICS-C-001"/>
+                            <constraint firstItem="TOPICS-LB-001" firstAttribute="leading" secondItem="TOPICS-SA-001" secondAttribute="leading" constant="24" id="TOPICS-C-002"/>
+                            <constraint firstItem="TOPICS-SA-001" firstAttribute="trailing" secondItem="TOPICS-LB-001" secondAttribute="trailing" constant="24" id="TOPICS-C-003"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Learning Topics" id="TOPICS-NI-001"/>
+                    <connections>
+                        <segue destination="LESSON-VC-001" kind="show" identifier="showLessonSegue" id="SEG-TOPICS-LESSON"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="TOPICS-FR-001" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1550" y="-50"/>
+        </scene>
+
+        <!--Lesson View Controller-->
+        <scene sceneID="SCN-LESSON-001">
+            <objects>
+                <viewController storyboardIdentifier="LessonViewController" id="LESSON-VC-001" customClass="LessonViewController" customModule="TestResultApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="LESSON-VW-001">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Micro-Lesson (UITextView, AVPlayer, WKWebView)" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LESSON-LB-001">
+                                <rect key="frame" x="24" y="414" width="345" height="24"/>
+                                <fontDescription key="fontDescription" style="UICTFontTextStyleTitle3"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="LESSON-SA-001"/>
+                        <color key="backgroundColor" systemColor="systemGroupedBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="LESSON-LB-001" firstAttribute="centerY" secondItem="LESSON-VW-001" secondAttribute="centerY" id="LESSON-C-001"/>
+                            <constraint firstItem="LESSON-LB-001" firstAttribute="leading" secondItem="LESSON-SA-001" secondAttribute="leading" constant="24" id="LESSON-C-002"/>
+                            <constraint firstItem="LESSON-SA-001" firstAttribute="trailing" secondItem="LESSON-LB-001" secondAttribute="trailing" constant="24" id="LESSON-C-003"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Micro-Lesson" id="LESSON-NI-001"/>
+                    <connections>
+                        <segue destination="WEBDOCS-VC-001" kind="show" identifier="showWebDocsSegue" id="SEG-LESSON-WEB"/>
+                        <segue destination="QUIZ-VC-001" kind="show" identifier="showQuizFromLessonSegue" id="SEG-LESSON-QUIZ"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="LESSON-FR-001" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2400" y="-50"/>
+        </scene>
+
+        <!--Web Docs View Controller-->
+        <scene sceneID="SCN-WEBDOCS-001">
+            <objects>
+                <viewController storyboardIdentifier="WebDocsViewController" id="WEBDOCS-VC-001" customClass="WebDocsViewController" customModule="TestResultApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="WEBDOCS-VW-001">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Reference Docs (WKWebView + UIToolbar)" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="WEBDOCS-LB-001">
+                                <rect key="frame" x="24" y="414" width="345" height="24"/>
+                                <fontDescription key="fontDescription" style="UICTFontTextStyleTitle3"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="WEBDOCS-SA-001"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="WEBDOCS-LB-001" firstAttribute="centerY" secondItem="WEBDOCS-VW-001" secondAttribute="centerY" id="WEBDOCS-C-001"/>
+                            <constraint firstItem="WEBDOCS-LB-001" firstAttribute="leading" secondItem="WEBDOCS-SA-001" secondAttribute="leading" constant="24" id="WEBDOCS-C-002"/>
+                            <constraint firstItem="WEBDOCS-SA-001" firstAttribute="trailing" secondItem="WEBDOCS-LB-001" secondAttribute="trailing" constant="24" id="WEBDOCS-C-003"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Reference Docs" id="WEBDOCS-NI-001"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="WEBDOCS-FR-001" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3250" y="-50"/>
+        </scene>
+
+        <!--Nav: Live Hub-->
+        <scene sceneID="SCN-NAV-LIVE">
+            <objects>
+                <navigationController id="NAV-LIVE-001" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Live Hub" image="globe" catalog="system" id="TBI-LIVE-001"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="NB-LIVE-001">
+                        <rect key="frame" x="0.0" y="59" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="LIVE-VC-001" kind="relationship" relationship="rootViewController" id="ROOT-LIVE-001"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="NAV-LIVE-FR" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="700" y="650"/>
+        </scene>
+
+        <!--Live Challenge View Controller-->
+        <scene sceneID="SCN-LIVE-001">
+            <objects>
+                <viewController storyboardIdentifier="LiveChallengeViewController" id="LIVE-VC-001" customClass="LiveChallengeViewController" customModule="TestResultApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="LIVE-VW-001">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Live Web Service (URLSession) &amp; Leaderboard" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LIVE-LB-001">
+                                <rect key="frame" x="24" y="414" width="345" height="24"/>
+                                <fontDescription key="fontDescription" style="UICTFontTextStyleTitle3"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="LIVE-SA-001"/>
+                        <color key="backgroundColor" systemColor="systemGroupedBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="LIVE-LB-001" firstAttribute="centerY" secondItem="LIVE-VW-001" secondAttribute="centerY" id="LIVE-C-001"/>
+                            <constraint firstItem="LIVE-LB-001" firstAttribute="leading" secondItem="LIVE-SA-001" secondAttribute="leading" constant="24" id="LIVE-C-002"/>
+                            <constraint firstItem="LIVE-SA-001" firstAttribute="trailing" secondItem="LIVE-LB-001" secondAttribute="trailing" constant="24" id="LIVE-C-003"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Live Hub" id="LIVE-NI-001"/>
+                    <connections>
+                        <segue destination="QUIZ-VC-001" kind="show" identifier="showQuizFromLiveSegue" id="SEG-LIVE-QUIZ"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="LIVE-FR-001" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1550" y="650"/>
+        </scene>
+
+        <!--Quiz View Controller-->
+        <scene sceneID="SCN-QUIZ-001">
+            <objects>
+                <viewController storyboardIdentifier="QuizViewController" hidesBottomBarWhenPushed="YES" id="QUIZ-VC-001" customClass="QuizViewController" customModule="TestResultApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="QUIZ-VW-001">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Interactive Quiz (Combo, Timer, Hints, Feedback)" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="QUIZ-LB-001">
+                                <rect key="frame" x="24" y="414" width="345" height="24"/>
+                                <fontDescription key="fontDescription" style="UICTFontTextStyleTitle3"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="QUIZ-SA-001"/>
+                        <color key="backgroundColor" systemColor="systemGroupedBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="QUIZ-LB-001" firstAttribute="centerY" secondItem="QUIZ-VW-001" secondAttribute="centerY" id="QUIZ-C-001"/>
+                            <constraint firstItem="QUIZ-LB-001" firstAttribute="leading" secondItem="QUIZ-SA-001" secondAttribute="leading" constant="24" id="QUIZ-C-002"/>
+                            <constraint firstItem="QUIZ-SA-001" firstAttribute="trailing" secondItem="QUIZ-LB-001" secondAttribute="trailing" constant="24" id="QUIZ-C-003"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Quiz" id="QUIZ-NI-001"/>
+                    <connections>
+                        <segue destination="RESULT-VC-001" kind="show" identifier="showResultSegue" id="SEG-QUIZ-RESULT"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="QUIZ-FR-001" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2400" y="-750"/>
+        </scene>
+
+        <!--Result View Controller-->
+        <scene sceneID="SCN-RESULT-001">
+            <objects>
+                <viewController storyboardIdentifier="ResultViewController" hidesBottomBarWhenPushed="YES" id="RESULT-VC-001" customClass="ResultViewController" customModule="TestResultApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="RESULT-VW-001">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Result, XP Rewards &amp; Answer Breakdown" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="RESULT-LB-001">
+                                <rect key="frame" x="24" y="414" width="345" height="24"/>
+                                <fontDescription key="fontDescription" style="UICTFontTextStyleTitle3"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="RESULT-SA-001"/>
+                        <color key="backgroundColor" systemColor="systemGroupedBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="RESULT-LB-001" firstAttribute="centerY" secondItem="RESULT-VW-001" secondAttribute="centerY" id="RESULT-C-001"/>
+                            <constraint firstItem="RESULT-LB-001" firstAttribute="leading" secondItem="RESULT-SA-001" secondAttribute="leading" constant="24" id="RESULT-C-002"/>
+                            <constraint firstItem="RESULT-SA-001" firstAttribute="trailing" secondItem="RESULT-LB-001" secondAttribute="trailing" constant="24" id="RESULT-C-003"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Quiz Results" id="RESULT-NI-001"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="RESULT-FR-001" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3250" y="-750"/>
+        </scene>
+
+        <!--Nav: Profile-->
+        <scene sceneID="SCN-NAV-PROFILE">
+            <objects>
+                <navigationController id="NAV-PROFILE-001" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Profile" image="person.crop.circle.fill" catalog="system" id="TBI-PROFILE-001"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="NB-PROFILE-001">
+                        <rect key="frame" x="0.0" y="59" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="PROFILE-VC-001" kind="relationship" relationship="rootViewController" id="ROOT-PROFILE-001"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="NAV-PROFILE-FR" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="700" y="1350"/>
+        </scene>
+
+        <!--Profile View Controller-->
+        <scene sceneID="SCN-PROFILE-001">
+            <objects>
+                <viewController storyboardIdentifier="ProfileViewController" id="PROFILE-VC-001" customClass="ProfileViewController" customModule="TestResultApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="PROFILE-VW-001">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Profile, Badges (UICollectionView), SQLite History &amp; Logout" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="PROFILE-LB-001">
+                                <rect key="frame" x="24" y="414" width="345" height="24"/>
+                                <fontDescription key="fontDescription" style="UICTFontTextStyleTitle3"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="PROFILE-SA-001"/>
+                        <color key="backgroundColor" systemColor="systemGroupedBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="PROFILE-LB-001" firstAttribute="centerY" secondItem="PROFILE-VW-001" secondAttribute="centerY" id="PROFILE-C-001"/>
+                            <constraint firstItem="PROFILE-LB-001" firstAttribute="leading" secondItem="PROFILE-SA-001" secondAttribute="leading" constant="24" id="PROFILE-C-002"/>
+                            <constraint firstItem="PROFILE-SA-001" firstAttribute="trailing" secondItem="PROFILE-LB-001" secondAttribute="trailing" constant="24" id="PROFILE-C-003"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Profile" id="PROFILE-NI-001"/>
+                    <connections>
+                        <segue destination="STUDYMAP-VC-001" kind="show" identifier="showStudyMapSegue" id="SEG-PROFILE-MAP"/>
+                        <segue destination="RESULT-VC-001" kind="show" identifier="showHistoryResultSegue" id="SEG-PROFILE-RESULT"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="PROFILE-FR-001" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1550" y="1350"/>
+        </scene>
+
+        <!--Study Map View Controller-->
+        <scene sceneID="SCN-STUDYMAP-001">
+            <objects>
+                <viewController storyboardIdentifier="StudyMapViewController" hidesBottomBarWhenPushed="YES" id="STUDYMAP-VC-001" customClass="StudyMapViewController" customModule="TestResultApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="STUDYMAP-VW-001">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Campus Study Spots (MapKit)" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="STUDYMAP-LB-001">
+                                <rect key="frame" x="24" y="414" width="345" height="24"/>
+                                <fontDescription key="fontDescription" style="UICTFontTextStyleTitle3"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="STUDYMAP-SA-001"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="STUDYMAP-LB-001" firstAttribute="centerY" secondItem="STUDYMAP-VW-001" secondAttribute="centerY" id="STUDYMAP-C-001"/>
+                            <constraint firstItem="STUDYMAP-LB-001" firstAttribute="leading" secondItem="STUDYMAP-SA-001" secondAttribute="leading" constant="24" id="STUDYMAP-C-002"/>
+                            <constraint firstItem="STUDYMAP-SA-001" firstAttribute="trailing" secondItem="STUDYMAP-LB-001" secondAttribute="trailing" constant="24" id="STUDYMAP-C-003"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Campus Study Spots" id="STUDYMAP-NI-001"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="STUDYMAP-FR-001" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2400" y="1350"/>
+        </scene>
+    </scenes>
+    <inferredMetricsTieBreakers>
+        <segue reference="SEG-HOME-QUIZ"/>
+        <segue reference="SEG-QUIZ-RESULT"/>
+    </inferredMetricsTieBreakers>
+    <resources>
+        <image name="globe" catalog="system" width="128" height="123"/>
+        <image name="house.fill" catalog="system" width="128" height="104"/>
+        <image name="list.bullet.rectangle.fill" catalog="system" width="128" height="93"/>
+        <image name="person.crop.circle.fill" catalog="system" width="128" height="123"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemGroupedBackgroundColor">
+            <color red="0.94901960784313721" green="0.94901960784313721" blue="0.96862745098039216" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
+

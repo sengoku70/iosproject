@@ -1034,12 +1034,19 @@ final class QuestionBank {
         ]
     }
     
-    func questions(for category: QuizCategory, count: Int = 5, shuffle: Bool = true) -> [Question] {
+    func questions(for category: QuizCategory, count: Int = 5, difficulty: Difficulty? = nil, shuffle: Bool = true) -> [Question] {
         var pool: [Question]
         if category == .quickQuiz {
             pool = allQuestions
         } else {
             pool = allQuestions.filter { $0.category == category }
+        }
+        
+        if let difficulty = difficulty {
+            let filtered = pool.filter { $0.difficulty == difficulty }
+            if !filtered.isEmpty {
+                pool = filtered
+            }
         }
         
         if shuffle {
