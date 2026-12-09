@@ -350,7 +350,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = TestResultApp/App/Info.plist;
+				INFOPLIST_FILE = "TestResultApp/App/Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "QuizPulse";
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -379,7 +379,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = TestResultApp/App/Info.plist;
+				INFOPLIST_FILE = "TestResultApp/App/Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "QuizPulse";
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
