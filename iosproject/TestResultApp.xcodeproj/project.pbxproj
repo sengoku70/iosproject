@@ -1,0 +1,341 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		000000200000000000000001 /* QuizViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000100000000000000001 /* QuizViewModel.swift */; };
+		000000200000000000000002 /* TestResultApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000100000000000000002 /* TestResultApp.swift */; };
+		000000200000000000000003 /* Difficulty.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000100000000000000003 /* Difficulty.swift */; };
+		000000200000000000000004 /* Question.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000100000000000000004 /* Question.swift */; };
+		000000200000000000000005 /* QuizCategory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000100000000000000005 /* QuizCategory.swift */; };
+		000000200000000000000006 /* TestResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000100000000000000006 /* TestResult.swift */; };
+		000000200000000000000007 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000100000000000000007 /* MainTabView.swift */; };
+		000000200000000000000008 /* CategoryCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000100000000000000008 /* CategoryCard.swift */; };
+		000000200000000000000009 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000100000000000000009 /* HomeView.swift */; };
+		00000020000000000000000A /* TestConfigSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000010000000000000000A /* TestConfigSheet.swift */; };
+		00000020000000000000000B /* ResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000010000000000000000B /* ResultView.swift */; };
+		00000020000000000000000C /* ReviewAnswersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000010000000000000000C /* ReviewAnswersView.swift */; };
+		00000020000000000000000D /* ScoreBreakdownBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000010000000000000000D /* ScoreBreakdownBar.swift */; };
+		00000020000000000000000E /* ActiveQuizView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000010000000000000000E /* ActiveQuizView.swift */; };
+		00000020000000000000000F /* OptionButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000010000000000000000F /* OptionButton.swift */; };
+		000000200000000000000010 /* QuestionGridSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000100000000000000010 /* QuestionGridSheet.swift */; };
+		000000200000000000000011 /* QuizTimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000100000000000000011 /* QuizTimerView.swift */; };
+		000000200000000000000012 /* CircularScoreRing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000100000000000000012 /* CircularScoreRing.swift */; };
+		000000200000000000000013 /* StatCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000100000000000000013 /* StatCard.swift */; };
+		000000200000000000000014 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000100000000000000014 /* HistoryView.swift */; };
+		000000200000000000000015 /* ResultRowCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000100000000000000015 /* ResultRowCard.swift */; };
+		000000200000000000000016 /* AnalyticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000100000000000000016 /* AnalyticsView.swift */; };
+		000000200000000000000017 /* HistoryStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000100000000000000017 /* HistoryStorage.swift */; };
+		000000200000000000000018 /* QuestionBank.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000100000000000000018 /* QuestionBank.swift */; };
+		AB00000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA00000000000001 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0000000000000001 /* TestResultApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TestResultApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA00000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "TestResultApp/Assets.xcassets"; sourceTree = SOURCE_ROOT; };
+		000000100000000000000001 /* QuizViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TestResultApp/ViewModels/QuizViewModel.swift"; sourceTree = SOURCE_ROOT; };
+		000000100000000000000002 /* TestResultApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TestResultApp/App/TestResultApp.swift"; sourceTree = SOURCE_ROOT; };
+		000000100000000000000003 /* Difficulty.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TestResultApp/Models/Difficulty.swift"; sourceTree = SOURCE_ROOT; };
+		000000100000000000000004 /* Question.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TestResultApp/Models/Question.swift"; sourceTree = SOURCE_ROOT; };
+		000000100000000000000005 /* QuizCategory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TestResultApp/Models/QuizCategory.swift"; sourceTree = SOURCE_ROOT; };
+		000000100000000000000006 /* TestResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TestResultApp/Models/TestResult.swift"; sourceTree = SOURCE_ROOT; };
+		000000100000000000000007 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TestResultApp/Views/MainTabView.swift"; sourceTree = SOURCE_ROOT; };
+		000000100000000000000008 /* CategoryCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TestResultApp/Views/Home/CategoryCard.swift"; sourceTree = SOURCE_ROOT; };
+		000000100000000000000009 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TestResultApp/Views/Home/HomeView.swift"; sourceTree = SOURCE_ROOT; };
+		00000010000000000000000A /* TestConfigSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TestResultApp/Views/Home/TestConfigSheet.swift"; sourceTree = SOURCE_ROOT; };
+		00000010000000000000000B /* ResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TestResultApp/Views/Result/ResultView.swift"; sourceTree = SOURCE_ROOT; };
+		00000010000000000000000C /* ReviewAnswersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TestResultApp/Views/Result/ReviewAnswersView.swift"; sourceTree = SOURCE_ROOT; };
+		00000010000000000000000D /* ScoreBreakdownBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TestResultApp/Views/Result/ScoreBreakdownBar.swift"; sourceTree = SOURCE_ROOT; };
+		00000010000000000000000E /* ActiveQuizView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TestResultApp/Views/Quiz/ActiveQuizView.swift"; sourceTree = SOURCE_ROOT; };
+		00000010000000000000000F /* OptionButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TestResultApp/Views/Quiz/OptionButton.swift"; sourceTree = SOURCE_ROOT; };
+		000000100000000000000010 /* QuestionGridSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TestResultApp/Views/Quiz/QuestionGridSheet.swift"; sourceTree = SOURCE_ROOT; };
+		000000100000000000000011 /* QuizTimerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TestResultApp/Views/Quiz/QuizTimerView.swift"; sourceTree = SOURCE_ROOT; };
+		000000100000000000000012 /* CircularScoreRing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TestResultApp/Views/Components/CircularScoreRing.swift"; sourceTree = SOURCE_ROOT; };
+		000000100000000000000013 /* StatCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TestResultApp/Views/Components/StatCard.swift"; sourceTree = SOURCE_ROOT; };
+		000000100000000000000014 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TestResultApp/Views/History/HistoryView.swift"; sourceTree = SOURCE_ROOT; };
+		000000100000000000000015 /* ResultRowCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TestResultApp/Views/History/ResultRowCard.swift"; sourceTree = SOURCE_ROOT; };
+		000000100000000000000016 /* AnalyticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TestResultApp/Views/Analytics/AnalyticsView.swift"; sourceTree = SOURCE_ROOT; };
+		000000100000000000000017 /* HistoryStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TestResultApp/Services/HistoryStorage.swift"; sourceTree = SOURCE_ROOT; };
+		000000100000000000000018 /* QuestionBank.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TestResultApp/Services/QuestionBank.swift"; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3300000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4400000000000001 = {
+			isa = PBXGroup;
+			children = (
+				4400000000000002 /* TestResultApp */,
+				4400000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4400000000000002 /* TestResultApp */ = {
+			isa = PBXGroup;
+			children = (
+				000000100000000000000001 /* QuizViewModel.swift */,
+				000000100000000000000002 /* TestResultApp.swift */,
+				000000100000000000000003 /* Difficulty.swift */,
+				000000100000000000000004 /* Question.swift */,
+				000000100000000000000005 /* QuizCategory.swift */,
+				000000100000000000000006 /* TestResult.swift */,
+				000000100000000000000007 /* MainTabView.swift */,
+				000000100000000000000008 /* CategoryCard.swift */,
+				000000100000000000000009 /* HomeView.swift */,
+				00000010000000000000000A /* TestConfigSheet.swift */,
+				00000010000000000000000B /* ResultView.swift */,
+				00000010000000000000000C /* ReviewAnswersView.swift */,
+				00000010000000000000000D /* ScoreBreakdownBar.swift */,
+				00000010000000000000000E /* ActiveQuizView.swift */,
+				00000010000000000000000F /* OptionButton.swift */,
+				000000100000000000000010 /* QuestionGridSheet.swift */,
+				000000100000000000000011 /* QuizTimerView.swift */,
+				000000100000000000000012 /* CircularScoreRing.swift */,
+				000000100000000000000013 /* StatCard.swift */,
+				000000100000000000000014 /* HistoryView.swift */,
+				000000100000000000000015 /* ResultRowCard.swift */,
+				000000100000000000000016 /* AnalyticsView.swift */,
+				000000100000000000000017 /* HistoryStorage.swift */,
+				000000100000000000000018 /* QuestionBank.swift */,
+				AA00000000000001 /* Assets.xcassets */,
+			);
+			name = TestResultApp;
+			sourceTree = "<group>";
+		};
+		4400000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0000000000000001 /* TestResultApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5500000000000001 /* TestResultApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6600000000000001 /* Build configuration list for PBXNativeTarget "TestResultApp" */;
+			buildPhases = (
+				7700000000000001 /* Sources */,
+				3300000000000001 /* Frameworks */,
+				2200000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TestResultApp;
+			productName = TestResultApp;
+			productReference = 0000000000000001 /* TestResultApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8800000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 6600000000000002 /* Build configuration list for PBXProject "TestResultApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 4400000000000001;
+			productRefGroup = 4400000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5500000000000001 /* TestResultApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2200000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AB00000000000001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7700000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000200000000000000001 /* QuizViewModel.swift in Sources */,
+				000000200000000000000002 /* TestResultApp.swift in Sources */,
+				000000200000000000000003 /* Difficulty.swift in Sources */,
+				000000200000000000000004 /* Question.swift in Sources */,
+				000000200000000000000005 /* QuizCategory.swift in Sources */,
+				000000200000000000000006 /* TestResult.swift in Sources */,
+				000000200000000000000007 /* MainTabView.swift in Sources */,
+				000000200000000000000008 /* CategoryCard.swift in Sources */,
+				000000200000000000000009 /* HomeView.swift in Sources */,
+				00000020000000000000000A /* TestConfigSheet.swift in Sources */,
+				00000020000000000000000B /* ResultView.swift in Sources */,
+				00000020000000000000000C /* ReviewAnswersView.swift in Sources */,
+				00000020000000000000000D /* ScoreBreakdownBar.swift in Sources */,
+				00000020000000000000000E /* ActiveQuizView.swift in Sources */,
+				00000020000000000000000F /* OptionButton.swift in Sources */,
+				000000200000000000000010 /* QuestionGridSheet.swift in Sources */,
+				000000200000000000000011 /* QuizTimerView.swift in Sources */,
+				000000200000000000000012 /* CircularScoreRing.swift in Sources */,
+				000000200000000000000013 /* StatCard.swift in Sources */,
+				000000200000000000000014 /* HistoryView.swift in Sources */,
+				000000200000000000000015 /* ResultRowCard.swift in Sources */,
+				000000200000000000000016 /* AnalyticsView.swift in Sources */,
+				000000200000000000000017 /* HistoryStorage.swift in Sources */,
+				000000200000000000000018 /* QuestionBank.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		9900000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		9900000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		9900000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "QuizPulse";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.TestResultApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				OTHER_SWIFT_FLAGS = "-disable-sandbox";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9900000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "QuizPulse";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.TestResultApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				OTHER_SWIFT_FLAGS = "-disable-sandbox";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6600000000000001 /* Build configuration list for PBXNativeTarget "TestResultApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9900000000000003 /* Debug */,
+				9900000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6600000000000002 /* Build configuration list for PBXProject "TestResultApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9900000000000001 /* Debug */,
+				9900000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8800000000000001 /* Project object */;
+}
